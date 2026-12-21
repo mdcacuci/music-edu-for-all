@@ -153,7 +153,11 @@ nav ul a.donate-btn:hover { background: var(--accent-dark); }
 .supporter-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
 .supporter-card { flex: 0 1 420px; }
 .supporters img { display: block; width: 100%; max-width: 280px; height: 110px; margin: 0 auto 16px; object-fit: contain; }
-.donor-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 20px 0 0; padding: 0; list-style: none; }
+.callout { margin-top: 20px; padding: 16px; border-top: 3px solid var(--accent); border-radius: 0 0 8px 8px; background: var(--panel-bg); }
+.callout p { margin: 0; }
+.callout .callout-label { color: var(--accent); font-size: 0.95rem; font-weight: 600; }
+.callout .callout-name { font-family: 'PlayfairDisplay', serif; font-size: 1.5rem; font-weight: 600; line-height: 1.4; }
+.donor-list {display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 20px 0 0; padding: 0; list-style: none; }
 .donor-list li { margin: 0; padding: 12px 20px; border-radius: 8px; background: var(--card-bg); }
 
 /* ===== Donate ===== */
