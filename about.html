@@ -11,7 +11,7 @@
     <meta property="og:title" content="About MEFA | Music Education for All, Las Vegas">
     <meta property="og:description" content="Meet the board and volunteers of Music Education for All (MEFA), a Las Vegas, Nevada nonprofit making music education accessible regardless of background or income.">
     <meta property="og:url" content="https://www.musiceducationforall.org/about.html">
-    <meta property="og:image" content="https://www.musiceducationforall.org/images/concert1.JPEG">
+    <meta property="og:image" content="https://www.musiceducationforall.org/images/web/concert1.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="styles.css">
     <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
@@ -21,146 +21,124 @@
 </head>
 <body>
     <header>
-        <nav>
-            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+        <nav aria-label="Main">
+            <a href="/" class="brand"><img src="logo.jpg" class="logo" width="752" height="345" alt="Music Education for All (MEFA) home"></a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
             <ul>
-                <li>
-                    <a href="/" style="padding:0;">
-                        <img src="logo.jpg" class="logo" alt="Music Education for All (MEFA) logo">
-                    </a>
-                </li>
-                <li><a href="/about.html">About Us</a></li>
+                <li><a href="/about.html" aria-current="page">About Us</a></li>
                 <li><a href="/events.html">Events</a></li>
                 <li><a href="/gallery.html">Gallery</a></li>
                 <li><a href="/get-involved.html">Get Involved</a></li>
                 <li><a href="/contact.html">Contact</a></li>
                 <li class="info-link"><a href="/501c3.html">What is a 501(c)(3)?</a></li>
-                <li class="social-link">
-                    <a href="https://instagram.com/musiceduforall/" target="_blank" rel="noopener noreferrer">
-                            <span class="insta-wrap" aria-hidden="true">
-                                <img src="insta.svg" class="insta-img regular" alt="Instagram logo">
-                                <img src="red-insta.svg" class="insta-img red" alt="Instagram logo red">
-                            </span>
-                    </a>
-                </li>
-                <li class="donate-link">
-                    <a href="/donate.html" class="donate-btn"><span>Donate</span></a>
-                </li>
+                <li class="social-link"><a href="https://www.instagram.com/musiceduforall/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <span class="insta-wrap"><img src="insta.svg" class="insta-img regular" alt=""><img src="red-insta.svg" class="insta-img red" alt=""></span>
+                </a></li>
+                <li><a href="/donate.html" class="donate-btn">Donate</a></li>
             </ul>
         </nav>
 
         <section id="hero">
-            <div class="hero-inner">
-                <h1>About Us</h1>
-                <p>Music Education for All is a registered <a href="/501c3.html">501(c)(3)</a> nonprofit organization based in Las Vegas, Nevada.</p>
-            </div>
+            <h1>About Us</h1>
+            <p>Music Education for All is a registered <a href="/501c3.html">501(c)(3)</a> nonprofit organization based in Las Vegas, Nevada.</p>
         </section>
     </header>
-    <hr>
-                <section id="gallery" class="section">
-                        <div class="slideshow-container" style="max-width:1000px;margin:0 auto;">
-                           <img src="images/YMCA%20Summer%202026/4ADD8563-56A8-4D17-8F19-C15DD90C7734.jpeg" alt="MEFA team members with students at the 2026 YMCA summer music camp in Las Vegas" style="width:100%;height:100%;display:block;border-radius:8px;object-fit:cover;object-position:center;">
-                        </div>
-                </section>
-                
 
     <main>
-        
-        <section id="programs" class="section content-body">
-            <h2 style="text-align: center;">Our Mission</h2>
-            <p style="font-style: italic; padding-left: 10vw; padding-right: 10vw; font-weight:900; text-align: center">
-                To provide children and adults in our community, regardless of background or income, the opportunity to learn, grow, and thrive through music education. We aim to empower creativity, build confidence, and inspire lifelong engagement with the musical arts.
-            </p>
+        <hr>
+
+        <div class="page-photo">
+            <img src="images/web/ymca-2026-06.jpg" alt="MEFA team members with students at the 2026 YMCA summer music camp in Las Vegas">
+        </div>
+
+        <section class="content-body">
+            <h2>Our Mission</h2>
+            <p class="mission">To provide children and adults in our community, regardless of background or income, the opportunity to learn, grow, and thrive through music education. We aim to empower creativity, build confidence, and inspire lifelong engagement with the musical arts.</p>
         </section>
 
-        <section class="section content-body">
-            <h2 style="text-align: center;">Key Initiatives</h2>
-            <p style="text-align:center; max-width:900px; margin: 0 auto 12px;">These initiatives directly support the mission to provide inclusive, high-quality music education and empower lifelong engagement:</p>
-
-            <h3>Scholarships for Underserved Students</h3>
-            <p>Provide need-based tuition assistance to ensure no student is turned away due to financial hardship.</p>
-
-            <h3>Summer Music Camps at the YMCA or Public Libraries</h3>
-            <p>Run week-long camps for kids and teens during summer breaks, combining music instruction, collaboration, and fun community activities.</p>
-
-            <h3>Student Performance Concerts</h3>
-            <p>Host regular concerts featuring student musicians to showcase their progress, build confidence, and engage the community.</p>
-
-            <h3>Instrument Lending Library</h3>
-            <p>Establish a library of instruments that students can borrow, reducing cost barriers for families.</p>
-
-            <h3>Music Outreach to Senior Homes</h3>
-            <p>Coordinate performances at local senior centers to bring joy, foster intergenerational connection, and give students real-world experience.</p>
-
-            <br><p>...and much more!</p>
+        <section class="content-body">
+            <h2>Key Initiatives</h2>
+            <p class="narrow centered">These initiatives directly support the mission to provide inclusive, high-quality music education and empower lifelong engagement:</p>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Scholarships for Underserved Students</h3>
+                    <p>Provide need-based tuition assistance to ensure no student is turned away due to financial hardship.</p>
+                </div>
+                <div class="card">
+                    <h3>Summer Music Camps at the YMCA or Public Libraries</h3>
+                    <p>Run week-long camps for kids and teens during summer breaks, combining music instruction, collaboration, and fun community activities.</p>
+                </div>
+                <div class="card">
+                    <h3>Student Performance Concerts</h3>
+                    <p>Host regular concerts featuring student musicians to showcase their progress, build confidence, and engage the community.</p>
+                </div>
+                <div class="card">
+                    <h3>Instrument Lending Library</h3>
+                    <p>Establish a library of instruments that students can borrow, reducing cost barriers for families.</p>
+                </div>
+                <div class="card">
+                    <h3>Music Outreach to Senior Homes</h3>
+                    <p>Coordinate performances at local senior centers to bring joy, foster intergenerational connection, and give students real-world experience.</p>
+                </div>
+            </div>
+            <p class="centered">...and much more!</p>
         </section>
 
-    
-            <hr>
-            <h1 style="text-align: center;">Our Team</h1> 
-            <br>     
+        <h2 class="section-title">Our Team</h2>
 
-        
-    
-        <section id="team-section" class="section content-body">
-    
-            <h2 style="text-align: center; margin-top: 28px;">Board Officers</h2>
-                <div id="team" class="team-grid">
-                <div class="member-card">
-                    <img src="images/team/patricia.jpeg" alt="Patricia Image" class="member-photo">
-                    <h4>Patricia</h4>
+        <section class="content-body">
+            <h2>Board Officers</h2>
+            <div class="team-grid">
+                <div class="card member-card">
+                    <img src="images/thumbs/team-patricia.jpg" alt="Patricia" loading="lazy">
+                    <h3>Patricia</h3>
                     <p class="role">President</p>
-                    <p class="bio">Patricia serves as the founder and president of New York Music Academy in Las Vegas, established in 2002. With over twenty years dedicated to advancing students' musical development, she brings experience from her teaching career, which began in Long Island, NY, in 1996. Identifying disparities in access to high-quality music education in Las Vegas, Patricia established the nonprofit to address these challenges. As president, Patricia leads MEFA's initiatives, outreach efforts, upholds the organization’s commitment to excellence and accessibility in music education to meet the needs of our community.</p>
+                    <p>Patricia serves as the founder and president of New York Music Academy in Las Vegas, established in 2002. With over twenty years dedicated to advancing students' musical development, she brings experience from her teaching career, which began in Long Island, NY, in 1996. Identifying disparities in access to high-quality music education in Las Vegas, Patricia established the nonprofit to address these challenges. As president, Patricia leads MEFA's initiatives and outreach efforts and upholds the organization’s commitment to excellence and accessibility in music education to meet the needs of our community.</p>
                 </div>
-
-                <div class="member-card">
-                    <img src="images/team/winnie.jpg" alt="Winnie Image" class="member-photo">
-                    <h4>Winnie</h4>
-                    <p class="role">Treasurer <br> Secretary</p>
-                    <p class="bio">Winnie is a finance professional and longtime Las Vegas resident with a strong connection to music. She grew up playing the piano, which develped her early appreciation for the arts. Winnie earned both her undergraduate and graduate degrees from UNLV and has lived in Las Vegas for over 20 years. She brings financial expertise, leadership experience, and a personal commitment to music education to her role with the nonprofit.</p>
+                <div class="card member-card">
+                    <img src="images/thumbs/team-winnie.jpg" alt="Winnie" loading="lazy">
+                    <h3>Winnie</h3>
+                    <p class="role">Treasurer &middot; Secretary</p>
+                    <p>Winnie is a finance professional and longtime Las Vegas resident with a strong connection to music. She grew up playing the piano, which developed her early appreciation for the arts. Winnie earned both her undergraduate and graduate degrees from UNLV and has lived in Las Vegas for over 20 years. She brings financial expertise, leadership experience, and a personal commitment to music education to her role with the nonprofit.</p>
                 </div>
-
-                <div class="member-card">
-                    <img src="images/team/ellie.png" alt="Ellie Image" class="member-photo">
-                    <h4>Ellie</h4>
-                    <p class="role">Communications Chair <br> Strategy Coordinator</p>
-                    <p class="bio">Ellie is a Las Vegas native currently studying at Carnegie Mellon University. She is an accomplished cellist with extensive performance and competition experience. She began studying cello at the age of two and has since earned recognition at the state and regional levels as a soloist, ensemble member, and orchestral musician. Ellie's artistic prowess and perspectives will strengthen engagement, support organizational growth, and expand equitable access to music education.</p>
+                <div class="card member-card">
+                    <img src="images/thumbs/team-ellie.jpg" alt="Ellie" loading="lazy">
+                    <h3>Ellie</h3>
+                    <p class="role">Communications Chair &middot; Strategy Coordinator</p>
+                    <p>Ellie is a Las Vegas native currently studying at Carnegie Mellon University. She is an accomplished cellist with extensive performance and competition experience. She began studying cello at the age of two and has since earned recognition at the state and regional levels as a soloist, ensemble member, and orchestral musician. Ellie's artistic prowess and perspectives will strengthen engagement, support organizational growth, and expand equitable access to music education.</p>
                 </div>
-
-                <div class="member-card">
-                    <img src="images/team/amelie.jpeg" alt="Amelie Image" class="member-photo">
-                    <h4>Amelie</h4>
-                    <p class="role">Youth Development Advisor <br> Marketing <br> Fundraising</p>
-                    <p class="bio">Amelie  is a high school student and accomplished pianist and figure skater from Las Vegas. She began playing piano at age three and has received awards at the state, regional, and international levels. Amelie is passionate about supporting the arts and has felt deep connections with arts-related businesses, helping them grow, thrive, and expand their reach. Amelie supports the foundation's fundraising, donor relations, and social media management, while also mentoring students in piano and music theory.</p>
+                <div class="card member-card">
+                    <img src="images/thumbs/team-amelie.jpg" alt="Amelie" loading="lazy">
+                    <h3>Amelie</h3>
+                    <p class="role">Youth Development Advisor &middot; Marketing &middot; Fundraising</p>
+                    <p>Amelie is a high school student and accomplished pianist and figure skater from Las Vegas. She began playing piano at age three and has received awards at the state, regional, and international levels. Amelie is passionate about supporting the arts and has felt deep connections with arts-related businesses, helping them grow, thrive, and expand their reach. Amelie supports the foundation's fundraising, donor relations, and social media management, while also mentoring students in piano and music theory.</p>
                 </div>
             </div>
         </section>
 
-        <section class="section content-body">
-            <h2 style="text-align: center;">Volunteers</h2>
-            <p style = "text-align: center; color: #b72f2f;">These could be you!</p>
-            <div class="volunteer-grid">
-                <div class="volunteer-card">
-                    <img src="images/team/kelsey.png" alt="Kelsey Meikle holding a clarinet" style="object-position:center top;">
-                    <h4>Kelsey</h4>
+        <section class="content-body">
+            <h2>Volunteers</h2>
+            <p class="centered">Want to join them? <a href="/get-involved.html">Get involved</a></p>
+            <div class="team-grid">
+                <div class="card member-card">
+                    <img src="images/thumbs/team-kelsey.jpg" alt="Kelsey" loading="lazy" style="object-position:center top">
+                    <h3>Kelsey</h3>
                     <p>Kelsey has been playing the clarinet for six years and describes music as a powerful source of joy, mindfulness, and connection. Inspired by the opportunities that music has given her, Kelsey plans to pursue music in college and hopes to make it a lifelong career. Her passion is to share the gift of music with others and help young people experience the same positive impact that music has had on her life.</p>
                 </div>
-
-                <div class="volunteer-card">
-                    <img src="images/team/matthew.jpg" alt="Matthew Cacuci">
-                    <h4>Matthew</h4>
+                <div class="card member-card">
+                    <img src="images/thumbs/team-matthew.jpg" alt="Matthew" loading="lazy">
+                    <h3>Matthew</h3>
                     <p>A former student of the foundation, Matthew attends the University of Pennsylvania majoring in Mechanical Engineering and Physics. Matthew cites his 12 year journey playing classical music as one of his most valuable life experiences. He manages the MEFA website and digital communications, as well as supports the organization's various events and initiatives.</p>
                 </div>
             </div>
         </section>
+    </main>
 
     <footer>
-        
         <p>Music Education for All (MEFA) is a 501(c)(3) nonprofit in Las Vegas, Nevada.</p>
-        <p><a href="/supporters.html">Our Supporters</a></p>
+        <p class="footer-links"><a href="/contact.html">Contact</a> <a href="/supporters.html">Our Supporters</a> <a href="https://www.instagram.com/musiceduforall/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
         <p>&copy; 2026 Music Education For All. All rights reserved.</p>
     </footer>
     <script src="nav.js"></script>
-    <script src="slideshow.js"></script>
 </body>
 </html>

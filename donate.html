@@ -11,7 +11,7 @@
     <meta property="og:title" content="Donate | Music Education for All (MEFA), Las Vegas">
     <meta property="og:description" content="Make a tax-deductible donation to Music Education for All (MEFA), a Las Vegas 501(c)(3) nonprofit funding music programs, instruments, and scholarships.">
     <meta property="og:url" content="https://www.musiceducationforall.org/donate.html">
-    <meta property="og:image" content="https://www.musiceducationforall.org/images/concert1.JPEG">
+    <meta property="og:image" content="https://www.musiceducationforall.org/images/web/concert1.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="styles.css">
     <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
@@ -21,64 +21,46 @@
 </head>
 <body>
     <header>
-        <nav>
-            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+        <nav aria-label="Main">
+            <a href="/" class="brand"><img src="logo.jpg" class="logo" width="752" height="345" alt="Music Education for All (MEFA) home"></a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
             <ul>
-                <li>
-                    <a href="/" style="padding:0;">
-                        <img src="logo.jpg" class="logo" alt="Music Education for All (MEFA) logo">
-                    </a>
-                </li>
                 <li><a href="/about.html">About Us</a></li>
                 <li><a href="/events.html">Events</a></li>
                 <li><a href="/gallery.html">Gallery</a></li>
                 <li><a href="/get-involved.html">Get Involved</a></li>
                 <li><a href="/contact.html">Contact</a></li>
                 <li class="info-link"><a href="/501c3.html">What is a 501(c)(3)?</a></li>
-                <li class="social-link">
-                    <a href="https://instagram.com/musiceduforall/" target="_blank" rel="noopener noreferrer">
-                            <span class="insta-wrap" aria-hidden="true">
-                                <img src="insta.svg" class="insta-img regular" alt="Instagram logo">
-                                <img src="red-insta.svg" class="insta-img red" alt="Instagram logo red">
-                            </span>
-                    </a>
-                </li>
-                <li class="donate-link">
-                    <a href="/donate.html" class="donate-btn"><span>Donate</span></a>
-                </li>
+                <li class="social-link"><a href="https://www.instagram.com/musiceduforall/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <span class="insta-wrap"><img src="insta.svg" class="insta-img regular" alt=""><img src="red-insta.svg" class="insta-img red" alt=""></span>
+                </a></li>
+                <li><a href="/donate.html" class="donate-btn" aria-current="page">Donate</a></li>
             </ul>
         </nav>
 
         <section id="hero">
-            <div class="hero-inner">
-                <h1>Donate</h1>
-            </div>
+            <h1>Donate</h1>
         </section>
-    </header> <hr>
-    
-                
+    </header>
 
-        <section id="donation-message" class="section content-body">
-            <h2 style="text-align:center;">Thank you for considering a donation</h2>
-            <p style="max-width:800px;margin:8px auto;text-align:center;">Your contribution helps us deliver music education programs to students who might not otherwise have access. Donations to Music Education For All are tax-deductible.</p>
-            <div style="text-align:center; margin:12px 0;">
-                <img src="images/donate_qr.png" alt="Donate QR" style="margin: 5vh; max-width:4000px;height:30vh;width:auto;border-radius:8px;box-shadow:0 6px 14px rgba(0,0,0,0.08);">
-            </div>
-            <p style="text-align:center; max-width:800px;margin:0 auto 8px;">We appreciate your support. Every gift directly funds programs, instruments, and scholarships.</p>
-            <p style="text-align:center;"><a href="/supporters.html">See our supporters</a></p>
+    <main>
+        <hr>
+
+        <section class="content-body centered">
+            <h2>Thank you for considering a donation</h2>
+            <p class="narrow">Your contribution helps us deliver music education programs to students who might not otherwise have access. Donations to Music Education For All are tax-deductible.</p>
+            <p><strong>Give with Zelle:</strong> scan the code in your banking app, or send to <strong>mefa9179@gmail.com</strong>.</p>
+            <img src="images/donate_qr.png" alt="Zelle QR code for donating to Music Education For All" class="donate-qr">
+            <p class="narrow">We appreciate your support. Every gift directly funds programs, instruments, and scholarships.</p>
+            <p><a href="/supporters.html">See our supporters</a></p>
         </section>
-
-        
-
     </main>
 
     <footer>
-
         <p>Music Education for All (MEFA) is a 501(c)(3) nonprofit in Las Vegas, Nevada.</p>
-        <p><a href="/supporters.html">Our Supporters</a></p>
+        <p class="footer-links"><a href="/contact.html">Contact</a> <a href="/supporters.html">Our Supporters</a> <a href="https://www.instagram.com/musiceduforall/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
         <p>&copy; 2026 Music Education For All. All rights reserved.</p>
     </footer>
     <script src="nav.js"></script>
-    <script src="slideshow.js"></script>
 </body>
 </html>
