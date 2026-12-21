@@ -154,6 +154,16 @@ nav ul li:first-child a { margin-left: 10px; margin-right: 16px; padding-top: 0;
 .event-photo-grid img { display:block; width:100%; height:100%; object-fit:cover; }
 @media (max-width:700px) { .event-photo-grid { grid-template-columns:1fr; } }
 
+/* Instagram embed: center the iframe (overrides Instagram's inline margin) */
+#instagram h2 { text-align:center; }
+#instagram iframe.instagram-media { display:block !important; margin:0 auto !important; }
+
+/* Home page: Programs and Instagram side by side, stacked on small screens */
+.home-columns { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:24px; max-width:1200px; margin:24px auto; }
+.home-columns .content-body { width:100%; margin:0; padding:36px 24px; box-sizing:border-box; }
+.home-columns h2 { margin-top:0; text-align:center; }
+@media (max-width:900px) { .home-columns { grid-template-columns:minmax(0, 1fr); } .home-columns .content-body { padding:24px 16px; } }
+
 /* Gallery page */
 .photo-gallery h2 { margin-top:0; }
 .gallery-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:12px; margin-top:16px; }
