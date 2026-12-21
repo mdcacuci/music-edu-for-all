@@ -164,6 +164,15 @@ nav ul li:first-child a { margin-left: 10px; margin-right: 16px; padding-top: 0;
 .home-columns h2 { margin-top:0; text-align:center; }
 @media (max-width:900px) { .home-columns { grid-template-columns:minmax(0, 1fr); } .home-columns .content-body { padding:24px 16px; } }
 
+/* Supporters page and home page supporter strip */
+.section.supporters { text-align:center; padding-bottom:36px; }
+.supporters h2 { margin-top:0; }
+.supporter-grid { display:flex; flex-wrap:wrap; justify-content:center; gap:24px; }
+.supporter-card { flex:0 1 420px; background:var(--card-bg); padding:28px 24px; border-radius:12px; box-shadow:0 8px 22px rgba(0,0,0,0.06); box-sizing:border-box; }
+.supporter-card img, .home-supporters img { display:block; width:100%; max-width:280px; height:110px; object-fit:contain; margin:0 auto; }
+.donor-list { list-style:none; padding:0; margin:20px 0 0; display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+.donor-list li { background:var(--card-bg); padding:12px 20px; border-radius:8px; }
+
 /* Gallery page */
 .photo-gallery h2 { margin-top:0; }
 .gallery-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:12px; margin-top:16px; }
