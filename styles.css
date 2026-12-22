@@ -151,13 +151,19 @@ nav ul a.donate-btn:hover { background: var(--accent-dark); }
 /* ===== Supporters ===== */
 .supporters { text-align: center; }
 .supporter-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
-.supporter-card { flex: 0 1 420px; }
-.supporters img { display: block; width: 100%; max-width: 280px; height: 110px; margin: 0 auto 16px; object-fit: contain; }
-.supporter-gold { border-top: 6px solid #c9a227; }
-.supporters img.logo-dark { width: auto; max-width: 100%; height: 150px; padding: 12px 20px; border-radius: 8px; background: #000; object-fit: contain; }
-.home-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 32px; margin-bottom: 16px; }
-.home-logos img { margin: 0; }
-.supporters img.logo-small { height: 80px; padding: 6px 12px; }
+.supporter-gold { flex: 0 1 440px; border-top: 6px solid #c9a227; }
+.supporter-std { flex: 0 1 320px; }
+/* Every logo sits in a frame of a fixed size: one size for Gold Supporters, one smaller size for Supporters */
+.logo-tile { display: flex; align-items: center; justify-content: center; max-width: 100%; margin: 0 auto 16px; padding: 14px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.logo-tile img { display: block; width: 100%; height: 100%; margin: 0; object-fit: contain; }
+.logo-tile-black { padding: 6px; border-color: #000; background: #000; } /* for logos that are white on black: the frame blends into the logo */
+.logo-gold { width: 340px; height: 170px; border: 2px solid #c9a227; }
+.logo-std { width: 250px; height: 125px; }
+.home-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px; margin-bottom: 20px; }
+.home-logos .logo-tile { margin: 0; }
+.home-logos .logo-tile-black { padding: 6px; border-color: #000; background: #000; } /* for logos that are white on black: the frame blends into the logo */
+.logo-gold { width: 280px; height: 140px; }
+.home-logos .logo-std { width: 200px; height: 100px; }
 .callout { margin-top: 20px; padding: 16px; border-top: 3px solid var(--accent); border-radius: 0 0 8px 8px; background: var(--panel-bg); }
 .callout p { margin: 0; }
 .callout .callout-label { color: var(--accent); font-size: 0.95rem; font-weight: 600; }
