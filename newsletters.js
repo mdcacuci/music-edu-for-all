@@ -5,7 +5,8 @@
 var NEWSLETTERS = [
     {
         title: '2026 Newsletter',
-        date: 'December 2026',
+        date: 'December 31, 2026',
+        author: 'Amelie Cacuci',
         url: '/newsletter-2026.html',
         image: 'images/thumbs/ymca-2026-17.jpg',
         alt: 'Instructor playing a flute for students at YMCA summer camp',
@@ -26,6 +27,7 @@ var NEWSLETTERS = [
                 '<a href="' + esc(n.url) + '" class="newsletter-card-photo"><img src="' + esc(n.image) + '" alt="' + esc(n.alt) + '" loading="lazy"></a>' +
                 '<p class="newsletter-kicker">' + esc(n.date) + '</p>' +
                 '<h3><a href="' + esc(n.url) + '">' + esc(n.title) + '</a></h3>' +
+                (n.author ? '<p class="newsletter-author">By ' + esc(n.author) + '</p>' : '') +
                 '<p>' + esc(n.summary) + '</p>' +
                 '<a href="' + esc(n.url) + '" class="btn btn-primary">Read</a>' +
                 '</article>';
